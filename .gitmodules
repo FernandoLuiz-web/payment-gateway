@@ -1,0 +1,6 @@
+[submodule "payment-api"]
+	path = payment-api
+	url = https://github.com/FernandoLuiz-web/payment-api.git
+[submodule "payment-processor"]
+	path = payment-processor
+	url = https://github.com/FernandoLuiz-web/payment-processor.git
